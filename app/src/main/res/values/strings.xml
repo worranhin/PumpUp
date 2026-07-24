@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PumpUp</string>
+    <string name="record_button">记录本次打气时间</string>
+    <string name="no_record">暂无打气记录</string>
+    <string name="last_pump_time">上次打气时间：%1$s</string>
+    <string name="elapsed_time">距离上次打气：%1$s</string>
+</resources>
